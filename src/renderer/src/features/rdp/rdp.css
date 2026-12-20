@@ -1,0 +1,28 @@
+/* the tab of a remote desktop: the native area of FreeRDP covers .rdp-area */
+.rdp-tab {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+.rdp-area {
+  flex: 1;
+  min-height: 0;
+  position: relative;
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.rdp-note {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  color: var(--text);
+}
+.rdp-note svg {
+  width: 32px;
+  height: 32px;
+  color: var(--accent);
+}

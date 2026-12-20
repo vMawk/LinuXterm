@@ -1,0 +1,10 @@
+[
+  {
+    "version": "1.0.0",
+    "date": "2026-12-20",
+    "notes": [
+      "**LinuXterm 1.0**: SSH terminal, SFTP explorer and server tools in one window.",
+      "**RDP in a tab**: remote desktops open inside the window through FreeRDP 3, following its size; the password goes"
+    ]
+  }
+]
