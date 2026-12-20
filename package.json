@@ -82,7 +82,7 @@
       ]
     },
     "linux": {
-      "icon": "build/icon.png",
+      "icon": "build/icons",
       "category": "Development",
       "synopsis": "SSH, SFTP and RDP in one window",
       "maintainer": "vMawk <markvanviegen23@gmail.com>",
