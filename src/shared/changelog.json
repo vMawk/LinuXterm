@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.0.1",
+    "date": "2026-12-20",
+    "notes": [
+      "Fixed: the app icon now shows in the application menu and the taskbar on Linux (it was only installed at 1024 × 1024)."
+    ]
+  },
+  {
     "version": "1.0.0",
     "date": "2026-12-20",
     "notes": [

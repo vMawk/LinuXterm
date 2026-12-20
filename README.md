@@ -155,6 +155,10 @@ npm run dist:linux   # dist/LinuXterm-<version>-linux-x86_64.AppImage and .deb
 
 ## Release notes
 
+### 1.0.1
+
+- Fixed: the app icon now shows in the application menu and the taskbar on Linux (it was only installed at 1024 × 1024).
+
 ### 1.0.0
 
 - **LinuXterm 1.0**: SSH terminal, SFTP explorer and server tools in one window.
