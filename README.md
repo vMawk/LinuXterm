@@ -155,6 +155,10 @@ npm run dist:linux   # dist/LinuXterm-<version>-linux-x86_64.AppImage and .deb
 
 ## Release notes
 
+### 1.0.2
+
+- Fixed: copying from the terminal now works the Linux way. **Ctrl+Shift+C** (or Ctrl+Insert) copies the selection, selecting text with the mouse copies it right away and a **right-click pastes**, as in MobaXterm and PuTTY. Ctrl+C still stops the running program.
+
 ### 1.0.1
 
 - Fixed: the app icon now shows in the application menu and the taskbar on Linux (it was only installed at 1024 × 1024).

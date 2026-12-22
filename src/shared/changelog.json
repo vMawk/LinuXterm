@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.0.2",
+    "date": "2026-12-22",
+    "notes": [
+      "Fixed: copying from the terminal now works the Linux way. **Ctrl+Shift+C** (or Ctrl+Insert) copies the selection, selecting text with the mouse copies it right away and a **right-click pastes**, as in MobaXterm and PuTTY. Ctrl+C still stops the running program."
+    ]
+  },
+  {
     "version": "1.0.1",
     "date": "2026-12-20",
     "notes": [

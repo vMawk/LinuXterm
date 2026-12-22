@@ -2,7 +2,7 @@
   "name": "linuxterm",
   "productName": "LinuXterm",
   "desktopName": "linuxterm.desktop",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "LinuXterm: free open-source MobaXterm alternative for Linux. SSH, SFTP and RDP in one app.",
   "main": "out/main/index.js",
   "scripts": {
