@@ -2,11 +2,13 @@
 // The screen of a terminal pane: opens its xterm, follows the size of the pane, then starts the session.
 import { onBeforeUnmount, onMounted, ref } from 'vue'
 import { connect, focusTerminal, type TerminalDock, type TerminalPane } from './terminal-dock'
+import { attachClipboard } from './terminal-clipboard'
 
 const props = defineProps<{ dock: TerminalDock; pane: TerminalPane }>()
 
 const screen = ref<HTMLElement>()
 let observer: ResizeObserver | undefined
+let detachClipboard: (() => void) | undefined
 
 const fit = () => {
   if (screen.value?.offsetParent) props.pane.fit.fit()
@@ -16,6 +18,7 @@ onMounted(() => {
   if (!screen.value) return
   const { term } = props.pane
   term.open(screen.value)
+  detachClipboard = attachClipboard(term, screen.value)
   fit()
   observer = new ResizeObserver(fit)
   observer.observe(screen.value)
@@ -24,7 +27,10 @@ onMounted(() => {
   void connect(props.dock, props.pane)
 })
 
-onBeforeUnmount(() => observer?.disconnect())
+onBeforeUnmount(() => {
+  observer?.disconnect()
+  detachClipboard?.()
+})
 </script>
 
 <template>
