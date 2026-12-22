@@ -107,4 +107,5 @@ it('certificates and keys security', async () => {
     assert.equal(fs.readFileSync(outside, 'utf8'), 'keep', 'symlink target is untouched')
     console.log('certificate scan, expiry and SSH keys ok')
   })().finally(() => fs.rmSync(temp, { recursive: true, force: true }))
-})
+  // generates real keys and certificates: slower than 5 s when the whole suite runs at once
+}, 30000)
